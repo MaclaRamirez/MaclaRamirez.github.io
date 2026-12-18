@@ -1,0 +1,19 @@
+# CV source: contains the referees' contact details. Only the PDF
+# (CV_RamirezTannus.pdf) is published on the website.
+CV.tex
+
+# LaTeX build files and the local CV build
+CV.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Claude Code local settings
+.claude/
+
+# macOS
+.DS_Store
